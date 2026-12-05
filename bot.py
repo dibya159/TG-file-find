@@ -35,7 +35,7 @@ const firebaseConfig = {
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
 const analytics = getAnalytics(app);"].rstrip("/")
-OWNER_USER_ID = int(os.environ.get("OWNER_USER_ID", "0"))
+OWNER_USER_ID = int(os.environ.get("@Madara_X_uchiha", "0"))
 PAGE_SIZE = 3
 
 
