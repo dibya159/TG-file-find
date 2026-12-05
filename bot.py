@@ -14,7 +14,27 @@ from telegram.ext import (
 
 BOT_TOKEN = os.environ["9048182953:AAGZqJuw3Ks58zaxrj1Ih8pC1OcfVFyxHto"]
 STORAGE_CHANNEL_ID = int(os.environ["STORAGE_CHANNEL_ID"])
-FIREBASE_DB_URL = os.environ["FIREBASE_DB_URL"].rstrip("/")
+FIREBASE_DB_URL = os.environ["// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyB8kRVhA9ELK_0p01GGkEwKNFoMiSIfP70",
+  authDomain: "nova-e4714.firebaseapp.com",
+  projectId: "nova-e4714",
+  storageBucket: "nova-e4714.firebasestorage.app",
+  messagingSenderId: "460539155416",
+  appId: "1:460539155416:web:ab7b2e215110f845d298ad",
+  measurementId: "G-3EL2H3M37R"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);"].rstrip("/")
 OWNER_USER_ID = int(os.environ.get("OWNER_USER_ID", "0"))
 PAGE_SIZE = 3
 
