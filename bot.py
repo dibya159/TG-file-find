@@ -12,7 +12,7 @@ from telegram.ext import (
     filters,
 )
 
-BOT_TOKEN = os.environ["BOT_TOKEN"]
+BOT_TOKEN = os.environ["9048182953:AAGZqJuw3Ks58zaxrj1Ih8pC1OcfVFyxHto"]
 STORAGE_CHANNEL_ID = int(os.environ["STORAGE_CHANNEL_ID"])
 FIREBASE_DB_URL = os.environ["FIREBASE_DB_URL"].rstrip("/")
 OWNER_USER_ID = int(os.environ.get("OWNER_USER_ID", "0"))
